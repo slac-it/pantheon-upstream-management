@@ -18,7 +18,7 @@ class UpstreamRequireCommand extends RequireCommand
     /**
      * {@inheritdoc}
      */
-    protected function configure()
+    protected function configure(): void
     {
         parent::configure();
         $this
@@ -71,7 +71,7 @@ class UpstreamRequireCommand extends RequireCommand
 
         // Update/generate the locked/composer.json file, unless --no-update was provided.
         if (!$addNoUpdate) {
-          $this->generateLockedComposerJson($io);
+            $this->generateLockedComposerJson($io);
         }
 
         // @codingStandardsIgnoreLine
